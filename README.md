@@ -23,6 +23,12 @@ Use this program at your own risk. I am not responsible your data. Always keep a
 
 I developed this in 2022 it is now 2025 I would fully test the program is working before using it to reliabily store data especially if you are using the newest python build as it has only been fully tested to be working and developed using Python 3.9 meaning I can only guarentee its reliability and functionality with this version as I do not control changes to the Python project and therefore if a major syntax update was to come out it could theoretically break the program and possibly cause data loss. I mainly made this app for myself and so would like to highlight this point for anyone intending to use it. If the app code ever gets updated (you can simply check the commmit history) I intend to remove this message as I would of course guarentee its functionality. I am simply putting this up as it has been roughly ~3 years since the projects code was developed or reviewed. Thank you for understanding.
 
+### Notice
+
+---
+
+This program was developed exclusively by me with absolutely zero assistance from any AI tool.
+
 ### Why?
 
 ---
