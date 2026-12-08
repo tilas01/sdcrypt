@@ -11,9 +11,26 @@ Contents
  * [Installation](#installation)
  * [Use](#use)
  * [Features](#features)
- * [Note](#note)
- * [To-Do](#to-do)
  * [License](#license)
+
+### Notice regarding Post Quantum Secure Encryption
+
+**I do not recommend using this project to store data** as it **does not implement PQS (Post Quantum Secure) Encryption** which may be a future requirement for reliably securely encrypting data that is not possible to decrypt, as of writing this.
+
+If you use this project anyway your files **could be vulnerable** to a **harvest now, decrypt later attack**, meaning anything encrypted with this program could be decrypted by anyone who has the encrypted file data harvested **if** the encryption used by sdcrypt eventually becomes no longer impossible to decrypt without the correct key and salt by using Quantum Computing as well as recent advancements in AI and any other contributing factors leading to the encryption being defeated, I am not responsible for this, you have been warned.
+
+### Notice regarding outdated encryption algorithms that are not PQS
+
+This script saves your password hash and randomly generated salt locally, meaning an attacker with access to your machine can easily use a GPU to brute force the password offline with no rate-limiting.
+It also uses older algorithms that are easier to brute-force the password for encryption with the salt being on the disk also for the password hash.
+Due to the **weaker algorithms used by this script it takes far less compute and therefore overall time than it generally would to brute-force the password to decrypt your data than if it was using the latest and most secure algorithms made with all protocols made with PQS in mind.**
+
+---
+
+### I will be archiving this repository to put it into a read-only state after adding all the above Notices
+*I will also be unarchiving the even older pylocker repository this was based on to add a similar but simpler notice regarding it not supporting Post Quantum Secure Encryption, and recommending not to use it.*
+
+---
 
 ### Disclaimer
 
@@ -21,7 +38,11 @@ Contents
 
 Use this program at your own risk. I am not responsible your data. Always keep a backup
 
-I developed this in 2022 it is now 2025 I would fully test the program is working before using it to reliabily store data especially if you are using the newest python build as it has only been fully tested to be working and developed using Python 3.9 meaning I can only guarentee its reliability and functionality with this version as I do not control changes to the Python project and therefore if a major syntax update was to come out it could theoretically break the program and possibly cause data loss. I mainly made this app for myself and so would like to highlight this point for anyone intending to use it. If the app code ever gets updated (you can simply check the commmit history) I intend to remove this message as I would of course guarentee its functionality. I am simply putting this up as it has been roughly ~3 years since the projects code was developed or reviewed. Thank you for understanding.
+## Code is not maintained or been used or tested since initial development in 2022 on Python (3.9) only.
+
+**This project was created in 2022 to help me learn Python and published as a FOSS application on GitHub, it does not get the regular maintenance any encryption tool you plan to rely on should and has only been written and tested with an old version of Python (3.9) with Python (3.15.2) being the latest stable version as of writing this.**
+
+I developed this in **2022 it is now 2026** I would fully test the program is working before using it to reliably store data especially if you are using the newest python build as it has only been fully tested to be working and developed using Python 3.9 meaning I can only guarentee its reliability and functionality with this version as I do not control changes to the Python project and therefore if a major syntax update was to come out it could theoretically break the program and possibly cause data loss. I mainly made this app for myself and so would like to highlight this point for anyone intending to use it. If the app code ever gets updated (you can simply check the commmit history) I intend to remove this message as I would of course guarantee its functionality. I am simply putting this up as it has been **roughly 4 years or more** since the projects code was developed or reviewed.** Thank you for understanding.
 
 ### Notice
 
@@ -53,8 +74,6 @@ $ cd sdcrypt
 $ pip3 install -r requirements.txt
 $ python3 main.py
 ```
-
-Install without git ([Python](https://www.python.org/downloads) 3.9 or higher required)
 
 How to install Python3 on Linux with the apt package manager:
 
